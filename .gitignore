@@ -1,0 +1,6 @@
+﻿.env
+*.db
+__pycache__/
+temp_tickets/
+*.pyc
+test_paymob.py
